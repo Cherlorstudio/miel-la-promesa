@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#170a2b">
+  <title>MIEL La Promesa — 100% Pura de Origen | Finca Sabaneta, Ovejas (Sucre)</title>
+  <meta name="description" content="Miel La Promesa 100% pura, cruda y sin pasteurizar. Cosechada en Finca Sabaneta, Ovejas (Sucre). Propiedades curativas reales para niños, adultos y adultos mayores.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Cpolygon points='14,2 24.5,8 24.5,20 14,26 3.5,20 3.5,8' fill='%23000' stroke='%23fdfdfd' stroke-width='1.5'/%3E%3Cpolygon points='14,7.5 19.5,10.7 19.5,17.3 14,20.5 8.5,17.3 8.5,10.7' fill='%23f5b942'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/fonts.css?v=6">
+  <link rel="stylesheet" href="assets/css/vesper.css?v=6">
+</head>
+<body>
+
+  <!-- FAST VESPER LOADER -->
+  <div id="vesper-loader" class="vesper-loader" role="status" aria-live="polite" aria-label="Despertando la colmena">
+    <canvas id="loader-canvas" aria-hidden="true"></canvas>
+    <div class="vesper-loader__top">
+      <span>MIEL LA PROMESA</span>
+      <span class="vesper-loader__sys">FINCA SABANETA / OVEJAS, SUCRE</span>
+    </div>
+    <div class="vesper-loader__bottom">
+      <div class="vesper-loader__meta">
+        <span class="vesper-loader__status">COSECHA 100% PURA · EXTRACCIÓN EN FRÍO</span>
+        <span id="loader-count" class="vesper-loader__count">000<span>%</span></span>
+      </div>
+      <div class="vesper-loader__track">
+        <span id="loader-fill" class="vesper-loader__fill"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- FLOATING VESPER GLASS HEADER -->
+  <header class="vesper-header">
+    <div class="vesper-header__inner">
+      <a href="#inicio" class="vesper-logo" aria-label="Miel La Promesa — Inicio" data-magnetic="0.32">
+        <span class="mag-inner">
+          <svg class="vesper-logo__mark" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <polygon points="14,2 24.5,8 24.5,20 14,26 3.5,20 3.5,8" stroke="#fdfdfd" stroke-width="1.35"/>
+            <polygon points="14,7.5 19.5,10.7 19.5,17.3 14,20.5 8.5,17.3 8.5,10.7" fill="#f5b942"/>
+          </svg>
+          <span>La Promesa</span>
+        </span>
+      </a>
+
+      <nav class="vesper-nav" aria-label="Navegación principal">
+        <a href="#propiedades" data-magnetic="0.35"><span class="mag-inner">Propiedades</span></a>
+        <a href="#familia" data-magnetic="0.35"><span class="mag-inner">Para tu Familia</span></a>
+        <a href="#origen" data-magnetic="0.35"><span class="mag-inner">Finca &amp; Frasco</span></a>
+        <a href="#pedidos" data-magnetic="0.35"><span class="mag-inner">Pedidos</span></a>
+      </nav>
+
+      <a href="https://wa.me/573205765332?text=Hola%20Miel%20La%20Promesa%2C%20quiero%20pedir%20miel%20100%25%20pura%20de%20Finca%20Sabaneta." target="_blank" rel="noopener" class="vesper-ghost" data-magnetic="0.28">
+        <span class="mag-inner">WhatsApp <span class="vesper-ghost__dot" aria-hidden="true"></span></span>
+      </a>
+
+      <button id="vesper-burger" class="vesper-burger" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Abrir menú">
+        <span class="vesper-burger__bar vesper-burger__bar--top" aria-hidden="true"></span>
+        <span class="vesper-burger__bar vesper-burger__bar--bot" aria-hidden="true"></span>
+      </button>
+
+      <nav id="mobile-nav" class="vesper-mobile-nav" aria-label="Navegación móvil">
+        <a href="#inicio">Inicio</a>
+        <a href="#propiedades">Propiedades Curativas</a>
+        <a href="#familia">Niños, Adultos y Mayores</a>
+        <a href="#origen">Finca Sabaneta &amp; Frasco</a>
+        <a href="#pedidos" class="vesper-ghost vesper-ghost--signal" style="margin-top:0.75rem;padding:0.75rem 1rem;">
+          Pedir Ahora <span class="vesper-ghost__dot" aria-hidden="true"></span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- LIVING WEBGL STAGE -->
+  <canvas id="living-stage" aria-hidden="true"></canvas>
+  <div class="stage-vignette" aria-hidden="true"></div>
+
+  <main>
+
+    <!-- ====================================================================
+         DOBRA 1 — HERO VIVO (Abeja Completa Centrada + Gancho + CTA Magnético)
+         ==================================================================== -->
+    <section id="scene-hero" class="scene-layer" aria-label="Miel La Promesa Inicio">
+      <div class="hero-top">
+        <div class="hero-badge-live v-reveal-block">
+          <span class="hero-badge-live__dot" aria-hidden="true"></span>
+          <span>[ FINCA SABANETA · OVEJAS, SUCRE · 100% PURA ]</span>
+        </div>
+        <h1 class="hero-h1" data-split-chars>El oro vivo que tu cuerpo reconoce.</h1>
+      </div>
+
+      <div class="hero-bottom">
+        <div class="hero-bottom-left">
+          <p class="hero-tagline v-reveal-block" style="transition-delay:120ms">
+            NO ES AZÚCAR DISFRAZADA: ES MEDICINA NATURAL 100% PURA, CRUDA Y EXTRAÍDA EN FRÍO EN LOS MONTES DE MARÍA.
+          </p>
+          <div class="hero-tags v-reveal-block" style="transition-delay:200ms">
+            <span>[ 100% PURA · 550 G ]</span>
+            <span class="hero-tags__sep" aria-hidden="true"></span>
+            <span>[ SIN PASTEURIZAR ]</span>
+            <span class="hero-tags__sep" aria-hidden="true"></span>
+            <span>[ ENVÍOS DESDE SUCRE ]</span>
+          </div>
+        </div>
+
+        <div class="scroll-cue" aria-hidden="true">
+          <span>Scroll</span>
+          <span class="scroll-cue__line"></span>
+        </div>
+
+        <div class="hero-bottom-right">
+          <p class="hero-desc v-reveal-block" style="transition-delay:160ms">
+            Cosechada y envasada en Finca Sabaneta (Km 43 vía Carmen de Bolívar). Rica en enzimas vivas, antioxidantes y 18 vitaminas y minerales esenciales.
+          </p>
+          <div class="v-reveal-block" style="transition-delay:240ms">
+            <a href="#pedidos" class="vesper-solid-cta" data-magnetic="0.32">
+              <span class="vesper-solid-cta__label"><span class="mag-inner">Pedir Mi Frasco</span></span>
+              <span class="vesper-solid-cta__icon" aria-hidden="true">
+                <img src="assets/images/send-icon.svg" alt="">
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         DOBRA 2 — CIENCIA & PROPIEDADES CURATIVAS (Sin cortes en ninguna pantalla)
+         ==================================================================== -->
+    <section id="scene-science" class="scene-layer" aria-label="Propiedades curativas de Miel La Promesa">
+      <div class="science-top">
+        <div class="science-kicker v-reveal-block">[ 02 · CIENCIA APÍCOLA Y PODER CURATIVO ]</div>
+        <h2 class="science-h2" data-split-chars>Más que dulzura: un laboratorio vivo.</h2>
+        <p class="science-lead v-reveal-block" style="transition-delay:120ms">
+          El 70% de la miel comercial pierde sus enzimas al ser calentada o mezclada con jarabes. Una sola cucharada (15 cc) de Miel La Promesa conserva intacto todo su poder bioactivo.
+        </p>
+      </div>
+
+      <div class="science-grid v-reveal-block" style="transition-delay:200ms">
+        <div class="science-cell">
+          <div class="vesper-prop">
+            <span class="vesper-prop__tag">[ 01 · RESPIRATORIA ]</span>
+            <h3 class="vesper-prop__title">Antibacteriana y Calmante</h3>
+            <p class="vesper-prop__desc">Su peróxido de hidrógeno natural y pH ácido alivian tos, irritación de garganta y protegen las vías respiratorias.</p>
+          </div>
+        </div>
+
+        <div class="science-cell">
+          <div class="vesper-prop">
+            <span class="vesper-prop__tag">[ 02 · DIGESTIVA ]</span>
+            <h3 class="vesper-prop__title">Enzimas y Prebióticos</h3>
+            <p class="vesper-prop__desc">Diastasa e invertasa vivas que nutren tu microbiota intestinal, alivian pesadez, acidez y fortalecen el estómago.</p>
+          </div>
+        </div>
+
+        <div class="science-cell">
+          <div class="vesper-prop">
+            <span class="vesper-prop__tag">[ 03 · REGENERADORA ]</span>
+            <h3 class="vesper-prop__title">Antioxidante y Cicatrizante</h3>
+            <p class="vesper-prop__desc">Polifenoles y flavonoides silvestres que combaten la inflamación celular, aceleran la cicatrización y cuidan el corazón.</p>
+          </div>
+        </div>
+
+        <div class="science-cell">
+          <div class="vesper-prop">
+            <span class="vesper-prop__tag">[ 04 · VITALIDAD ]</span>
+            <h3 class="vesper-prop__title">18 Micronutrientes Reales</h3>
+            <p class="vesper-prop__desc">Vitaminas B1, B2, B5, B6, B12, C, niacina y ácido fólico junto a hierro, magnesio, zinc, potasio, calcio y fósforo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAST SCROLL TRACKS -->
+    <div class="scroll-tracks" aria-hidden="true">
+      <div id="inicio" class="scroll-track scroll-track--dobra1"></div>
+      <div id="propiedades" class="scroll-track scroll-track--dobra2"></div>
+      <div class="scroll-track scroll-track--bridge"></div>
+    </div>
+
+    <div class="editorial-flow">
+
+      <!-- ==================================================================
+           DOBRA 3 — DOLORES ATENDIDOS: NIÑOS, ADULTOS Y ADULTOS MAYORES
+           ================================================================== -->
+      <div id="familia" class="vesper-card-wrap">
+        <section class="vesper-paper-card stages-card" aria-label="Beneficios por etapa de vida">
+          <div class="stages-head">
+            <div>
+              <div class="stages-kicker">[ 03 · ALIVIO REAL PARA CADA GENERACIÓN ]</div>
+              <h2 class="stages-title">Un frasco, tres generaciones protegidas.</h2>
+            </div>
+            <p class="stages-hook">
+              Cambia el azúcar refinado por alimento vivo. Así actúa Miel La Promesa frente a los malestares más frecuentes en cada etapa de la vida:
+            </p>
+          </div>
+
+          <div class="stages-grid">
+            <article class="stage-col">
+              <div>
+                <div class="stage-col__top">
+                  <span class="stage-col__num">[ 01 ]</span>
+                  <span class="stage-col__pill">Mayores de 1 año</span>
+                </div>
+                <h3 class="stage-col__name">Niños y Jóvenes</h3>
+                <p class="stage-col__pain">
+                  <strong>Dolores que atiende:</strong> Tos nocturna que interrumpe el sueño, defensas bajas en cambios de clima y fatiga escolar por exceso de azúcares industriales.
+                </p>
+                <ul class="stage-col__list">
+                  <li>Suaviza la garganta y calma la tos seca antes de dormir sin jarabes químicos.</li>
+                  <li>Refuerza el sistema inmune con Vitamina C, Zinc y Hierro natural.</li>
+                  <li>Aporta energía limpia y sostenida para la concentración y el crecimiento.</li>
+                </ul>
+              </div>
+              <div class="stage-col__dose">Uso ideal · 1 cucharadita en la mañana o antes de dormir</div>
+            </article>
+
+            <article class="stage-col">
+              <div>
+                <div class="stage-col__top">
+                  <span class="stage-col__num">[ 02 ]</span>
+                  <span class="stage-col__pill">Energía y Balance</span>
+                </div>
+                <h3 class="stage-col__name">Adultos y Deportistas</h3>
+                <p class="stage-col__pain">
+                  <strong>Dolores que atiende:</strong> Cansancio crónico, gastritis o acidez por estrés, bajones de energía a media tarde y sueño poco reparador.
+                </p>
+                <ul class="stage-col__list">
+                  <li>Combustible natural inmediato pre y post entrenamiento sin picos artificiales.</li>
+                  <li>Calma la mucosa gástrica y favorece una digestión liviana todos los días.</li>
+                  <li>Estimula la serotonina nocturna para descansar profundo y despertar renovado.</li>
+                </ul>
+              </div>
+              <div class="stage-col__dose">Uso ideal · 1 cucharada (15 cc) en ayunas o infusión tibia</div>
+            </article>
+
+            <article class="stage-col">
+              <div>
+                <div class="stage-col__top">
+                  <span class="stage-col__num">[ 03 ]</span>
+                  <span class="stage-col__pill">Longevidad Activa</span>
+                </div>
+                <h3 class="stage-col__name">Adultos Mayores</h3>
+                <p class="stage-col__pain">
+                  <strong>Dolores que atiende:</strong> Vulnerabilidad a gripes, inflamación articular, digestión lenta, fatiga y pérdida de minerales esenciales.
+                </p>
+                <ul class="stage-col__list">
+                  <li>Alto poder antioxidante que protege el corazón, la circulación y la memoria.</li>
+                  <li>Minerales biodisponibles (Magnesio, Potasio, Calcio y Fósforo) para huesos y vitalidad.</li>
+                  <li>Alivio suave para la garganta, el tránsito intestinal y el descanso nocturno.</li>
+                </ul>
+              </div>
+              <div class="stage-col__dose">Uso ideal · 1 cucharada diaria con agua tibia y limón</div>
+            </article>
+          </div>
+
+          <div class="nutrition-strip">
+            <div>
+              <div class="nutrition-strip__label">Vitaminas · Porción 1 cucharada (15 cc)</div>
+              <p class="nutrition-strip__val">B1 · B2 · Niacina · B5 · B6 · Ácido Fólico · B12 · Vitamina C</p>
+            </div>
+            <div>
+              <div class="nutrition-strip__label">Minerales Bioactivos</div>
+              <p class="nutrition-strip__val">Cobre (Cu) · Cloro (Cl) · Calcio (Ca) · Hierro (Fe) · Magnesio (Mg) · Manganeso (Mn) · Fósforo (P) · Potasio (K) · Sodio (Na) · Zinc (Zn)</p>
+            </div>
+            <div class="nutrition-strip__badge">
+              0% Grasa · 0% Colesterol · 100% Enzimas Vivas sin pasteurizar.
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ==================================================================
+           DOBRA 4 — ORIGEN FINCA SABANETA & NUEVA IMAGEN PREMIUM
+           ================================================================== -->
+      <div id="origen" class="vesper-card-wrap">
+        <section class="vesper-paper-card brand-card" aria-label="Origen y nueva imagen de Miel La Promesa">
+          <div>
+            <div class="stages-kicker">[ 04 · ORIGEN REAL &amp; NUEVA IMAGEN PREMIUM ]</div>
+            <h2 class="brand-card__title">Nuestra historia evoluciona. La pureza nunca cambia.</h2>
+            <p class="brand-card__lead">
+              Renovamos nuestra etiqueta tradicional con un perfil de exportación en negro mate y dorado 24k, manteniendo exactamente la misma promesa familiar: miel pura del panal, sin intermediarios ni alteraciones.
+            </p>
+
+            <div class="brand-meta-grid">
+              <div>
+                <div class="brand-meta__k">Origen Certificado</div>
+                <div class="brand-meta__v">Finca Sabaneta · Ovejas (Sucre)</div>
+              </div>
+              <div>
+                <div class="brand-meta__k">Ubicación Exacta</div>
+                <div class="brand-meta__v">Kilómetro 43 vía Carmen de Bolívar</div>
+              </div>
+              <div>
+                <div class="brand-meta__k">Presentación Reserva</div>
+                <div class="brand-meta__v">Frasco Vidrio · Contenido Neto 550 g</div>
+              </div>
+              <div>
+                <div class="brand-meta__k">Líneas Directas</div>
+                <div class="brand-meta__v">320 576 5332 · 316 222 7967</div>
+              </div>
+            </div>
+
+            <div class="brand-purity-box">
+              <strong>¿Cómo sabes que Miel La Promesa es 100% pura?</strong>
+              <p>
+                Con el tiempo y los cambios de temperatura, la miel verdaderamente cruda puede cristalizarse de forma natural. Esa textura cremosa es la prueba científica de que conserva su glucosa natural, su polen y sus enzimas intactas.
+              </p>
+            </div>
+
+            <a href="#pedidos" class="vesper-solid-cta vesper-solid-cta--dark" data-magnetic="0.32">
+              <span class="vesper-solid-cta__label"><span class="mag-inner">Quiero Mi Miel La Promesa</span></span>
+              <span class="vesper-solid-cta__icon" aria-hidden="true">
+                <img src="assets/images/send-icon.svg" alt="">
+              </span>
+            </a>
+          </div>
+
+          <div class="showcase-wrap">
+            <div class="showcase-stage">
+              <img src="assets/images/bottle-la-promesa.jpg" alt="Frasco hexagonal de lujo Miel La Promesa 550g" data-showcase-img="bottle" class="is-active">
+              <img src="assets/images/label-la-promesa-premium.jpg" alt="Nueva etiqueta premium en negro mate y dorado 24k de Miel La Promesa" data-showcase-img="label">
+              <img src="assets/images/bee-honeycomb.jpg" alt="Abeja melífera sobre panal dorado en Finca Sabaneta" data-showcase-img="panal">
+            </div>
+
+            <div class="showcase-tabs" role="tablist" aria-label="Galería Miel La Promesa">
+              <button type="button" class="showcase-tab is-active" data-showcase-tab="bottle" data-magnetic="0.2"><span class="mag-inner">[ 01 ] Frasco 550g</span></button>
+              <button type="button" class="showcase-tab" data-showcase-tab="label" data-magnetic="0.2"><span class="mag-inner">[ 02 ] Nueva Etiqueta</span></button>
+              <button type="button" class="showcase-tab" data-showcase-tab="panal" data-magnetic="0.2"><span class="mag-inner">[ 03 ] Panal Vivo</span></button>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ==================================================================
+           DOBRA 5 — CIERRE DE CONVERSIÓN, WHATSAPP DIRECTO & FAQ
+           ================================================================== -->
+      <footer id="pedidos" class="vesper-footer">
+        <div class="closing-head">
+          <div class="closing-kicker">[ 05 · COSECHA LIMITADA · DESPACHO DIRECTO DE FINCA ]</div>
+          <h2 class="vesper-footer__title">Lleva salud pura a tu mesa hoy.</h2>
+          <p class="closing-sub">
+            Cada lote depende de la floración natural de Finca Sabaneta. Reserva tu frasco de 550 g directamente por WhatsApp sin intermediarios.
+          </p>
+
+          <div class="closing-actions">
+            <a href="https://wa.me/573205765332?text=Hola%20Miel%20La%20Promesa%2C%20quiero%20hacer%20un%20pedido%20de%20miel%20100%25%20pura%20(550g)." target="_blank" rel="noopener" class="vesper-solid-cta" data-magnetic="0.32">
+              <span class="vesper-solid-cta__label"><span class="mag-inner">Pedir al 320 576 5332</span></span>
+              <span class="vesper-solid-cta__icon" aria-hidden="true">
+                <img src="assets/images/send-icon.svg" alt="">
+              </span>
+            </a>
+
+            <a href="https://wa.me/573162227967?text=Hola%20Miel%20La%20Promesa%2C%20quiero%20informaci%C3%B3n%20para%20pedir%20miel%20100%25%20pura." target="_blank" rel="noopener" class="vesper-ghost vesper-ghost--signal" data-magnetic="0.28">
+              <span class="mag-inner">Línea 2 · 316 222 7967 <span class="vesper-ghost__dot" aria-hidden="true"></span></span>
+            </a>
+          </div>
+        </div>
+
+        <div class="vesper-contact-wrap">
+          <form id="vesper-contact-form" class="vesper-contact-form" novalidate>
+            <input name="name" type="text" placeholder="Tu nombre" aria-label="Tu nombre" autocomplete="name">
+            <select name="qty" aria-label="Cantidad de frascos">
+              <option value="1 Frasco (550 g)">1 Frasco · 550 g</option>
+              <option value="2 Frascos Familiares (2 × 550 g)">2 Frascos · Pack Familiar</option>
+              <option value="4 Frascos Reserva (4 × 550 g)">4 Frascos · Pack Ahorro</option>
+              <option value="Pedido Mayorista / Tienda">Pedido Mayorista / Tienda</option>
+            </select>
+            <button type="submit" class="vesper-ghost vesper-ghost--signal" data-magnetic="0.28">
+              <span class="mag-inner">Enviar por WhatsApp <span class="vesper-ghost__dot" aria-hidden="true"></span></span>
+            </button>
+          </form>
+          <div id="vesper-form-feedback" class="vesper-form-feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="closing-faq" aria-label="Preguntas rápidas">
+          <div class="closing-faq__item">
+            <button class="closing-faq__btn" type="button" aria-expanded="true" aria-controls="q-1">
+              <span class="closing-faq__q">¿Pueden consumirla niños y adultos mayores todos los días?</span>
+              <span class="closing-faq__plus" aria-hidden="true"></span>
+            </button>
+            <div id="q-1" class="closing-faq__panel is-open" role="region">
+              <p class="closing-faq__answer">
+                Sí. Es ideal para niños mayores de 1 año, adultos y adultos mayores. (Por recomendación pediátrica internacional, no se debe dar miel a bebés menores de 12 meses).
+              </p>
+            </div>
+          </div>
+
+          <div class="closing-faq__item">
+            <button class="closing-faq__btn" type="button" aria-expanded="false" aria-controls="q-2">
+              <span class="closing-faq__q">¿Por qué a veces se cristaliza o cambia de color según la cosecha?</span>
+              <span class="closing-faq__plus" aria-hidden="true"></span>
+            </button>
+            <div id="q-2" class="closing-faq__panel" role="region">
+              <p class="closing-faq__answer">
+                Porque es miel 100% viva de floración silvestre en los Montes de María. Nunca la sobrecalentamos ni le añadimos químicos; si se cristaliza, basta un baño María suave por debajo de 40 °C para devolverla líquida sin perder sus enzimas.
+              </p>
+            </div>
+          </div>
+
+          <div class="closing-faq__item">
+            <button class="closing-faq__btn" type="button" aria-expanded="false" aria-controls="q-3">
+              <span class="closing-faq__q">¿Cómo llegan los pedidos desde Finca Sabaneta (Ovejas, Sucre)?</span>
+              <span class="closing-faq__plus" aria-hidden="true"></span>
+            </button>
+            <div id="q-3" class="closing-faq__panel" role="region">
+              <p class="closing-faq__answer">
+                Despachamos en empaque protector para vidrio a Sucre, Bolívar, la Costa Caribe y toda Colombia. Escríbenos al 320 576 5332 o al 316 222 7967 y coordinamos tu entrega inmediata.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Redes Sociales Oficiales (Vesper Magnetic Pills) -->
+        <div class="vesper-social-bar" aria-label="Redes sociales oficiales de Miel La Promesa">
+          <span class="vesper-social-bar__label">[ SÍGUENOS EN REDES ]</span>
+          <div class="vesper-social-bar__links">
+            <a href="https://www.instagram.com/miel.lapromesa/" target="_blank" rel="noopener" class="vesper-social-link" data-magnetic="0.30" aria-label="Instagram @miel.lapromesa">
+              <span class="mag-inner">
+                <svg class="vesper-social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2.5" y="2.5" width="19" height="19" rx="5"></rect>
+                  <circle cx="12" cy="12" r="4.5"></circle>
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+                </svg>
+                <span>Instagram · @miel.lapromesa</span>
+              </span>
+            </a>
+
+            <a href="https://www.facebook.com/MielLaPromesa" target="_blank" rel="noopener" class="vesper-social-link" data-magnetic="0.30" aria-label="Facebook Miel La Promesa">
+              <span class="mag-inner">
+                <svg class="vesper-social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M15 3h-3a4 4 0 0 0-4 4v3H5v4h3v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2V3z"></path>
+                </svg>
+                <span>Facebook · Miel La Promesa</span>
+              </span>
+            </a>
+          </div>
+        </div>
+
+        <div class="vesper-footer__rule"></div>
+
+        <div class="vesper-footer__bottom">
+          <span>MIEL LA PROMESA · FINCA SABANETA · OVEJAS (SUCRE) · KM 43 VÍA CARMEN DE BOLÍVAR</span>
+          <div class="vesper-footer__phones">
+            <a href="tel:+573205765332" data-magnetic="0.32"><span class="mag-inner">320 576 5332</span></a>
+            <a href="tel:+573162227967" data-magnetic="0.32"><span class="mag-inner">316 222 7967</span></a>
+            <a href="#inicio" data-magnetic="0.32"><span class="mag-inner">Arriba ↑</span></a>
+          </div>
+        </div>
+      </footer>
+
+    </div>
+  </main>
+
+  <script src="assets/js/stage.js?v=6"></script>
+</body>
+</html>
